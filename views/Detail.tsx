@@ -44,7 +44,7 @@ const Detail: React.FC<DetailProps> = ({ item, onBack }) => {
           {/* Official Badge */}
           <div className="absolute top-4 right-4 bg-black/30 backdrop-blur-md border border-white/20 text-white text-[10px] px-2.5 py-1 rounded-full flex items-center shadow-lg">
             <ShieldCheck className="w-3 h-3 mr-1 text-sky-300" />
-            江阳社保 · 官方发布
+            南岸社保 · 官方发布
           </div>
         </div>
 

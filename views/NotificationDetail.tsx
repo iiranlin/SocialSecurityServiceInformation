@@ -41,15 +41,15 @@ const NotificationDetail: React.FC<NotificationDetailProps> = ({ onBack }) => {
           <div className="flex items-center space-x-4 mt-4 text-xs text-slate-500">
             <div className="flex items-center">
               <Building2 className="w-3.5 h-3.5 mr-1" />
-              <span>江阳区社保中心</span>
+              <span>南岸区社保中心</span>
             </div>
             <div className="flex items-center">
               <Calendar className="w-3.5 h-3.5 mr-1" />
-              <span>2024-06-15</span>
+              <span>2024-06-20</span>
             </div>
             <div className="flex items-center">
               <Eye className="w-3.5 h-3.5 mr-1" />
-              <span>12,305</span>
+              <span>18,520</span>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@ const NotificationDetail: React.FC<NotificationDetailProps> = ({ onBack }) => {
             各参保单位、灵活就业人员：
           </p>
           <p>
-            根据四川省统计局发布的2023年全省城镇全部单位就业人员平均工资数据，现就我区2024年度社会保险缴费基数上下限调整有关事项通知如下：
+            根据重庆市人力资源和社会保障局发布的2024年度社会保险缴费基数上下限核定通知，现就我区2024年度社会保险缴费基数上下限调整有关事项通知如下：
           </p>
 
           <div className="bg-white rounded-xl shadow-sm border border-slate-100 p-5 my-4">
@@ -73,15 +73,11 @@ const NotificationDetail: React.FC<NotificationDetailProps> = ({ onBack }) => {
              <ul className="space-y-3 text-sm">
                <li className="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
                  <span className="text-slate-500">缴费基数上限</span>
-                 <span className="font-bold text-slate-900">22,155 元/月</span>
+                 <span className="font-bold text-slate-900">21,793 元/月</span>
                </li>
                <li className="flex justify-between items-center py-2 border-b border-dashed border-slate-200">
                  <span className="text-slate-500">缴费基数下限</span>
-                 <span className="font-bold text-slate-900">4,431 元/月</span>
-               </li>
-               <li className="flex justify-between items-center py-2">
-                 <span className="text-slate-500">全口径平均工资</span>
-                 <span className="font-bold text-slate-900">7,385 元/月</span>
+                 <span className="font-bold text-slate-900">4,359 元/月</span>
                </li>
              </ul>
           </div>
@@ -93,26 +89,27 @@ const NotificationDetail: React.FC<NotificationDetailProps> = ({ onBack }) => {
              新的缴费基数上下限自<span className="font-bold text-blue-600 mx-1">2024年1月1日</span>起执行。
            </p>
            <p>
-             已按原基数缴纳了2024年1月至调整当月社会保险费的参保单位和人员，将统一进行差额补收或退费处理。请各参保单位及时核对本单位职工缴费情况，确保足额缴纳。
+             已按原基数缴纳了2024年1月至调整当月社会保险费的参保单位和人员，将进行差额补收或退费处理。请各参保单位关注“南岸社保”微信公众号或渝快办APP进行相关业务核对。
            </p>
 
            <h3 className="font-bold text-slate-900 text-lg">
              三、灵活就业人员缴费档次
            </h3>
            <p>
-             灵活就业人员可根据自身经济能力，在全口径平均工资的60%至300%之间自愿选择缴费档次。具体缴费标准详见附表。
+             灵活就业人员可根据自身经济能力，在缴费基数上下限之间自愿选择缴费档次。具体缴费标准可通过重庆人社APP查询。
            </p>
 
            <div className="bg-blue-50/50 rounded-lg p-4 text-sm text-blue-800 border border-blue-100 mt-2">
              <span className="font-bold block mb-1">温馨提示：</span>
-             建议大家通过“江阳人社”APP或微信小程序进行线上办理，避免线下排队等候。如有疑问，请拨打服务热线 12333。
+             建议大家优先通过“重庆人社”APP或微服务进行线上办理。如有疑问，请拨打南岸社保中心咨询电话 023-62522092。
            </div>
         </div>
 
         <div className="mt-10 mb-20 text-right">
-           <p className="text-sm font-bold text-slate-900">江阳区社会保险事务中心</p>
-           <p className="text-xs text-slate-500 mt-1">2024年6月15日</p>
+           <p className="text-sm font-bold text-slate-900">南岸区社会保险事务中心</p>
+           <p className="text-xs text-slate-500 mt-1">2024年6月20日</p>
         </div>
+
       </div>
     </div>
   );
