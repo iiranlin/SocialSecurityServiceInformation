@@ -106,7 +106,7 @@ const Home: React.FC<HomeProps> = ({ onSelectService, onOpenNotification }) => {
         {/* Elegant Footer */}
         <div className="mt-10 mb-6 flex flex-col items-center justify-center opacity-60">
            <p className="text-[10px] text-gray-400 font-medium tracking-wide">
-             南岸区社会保险事务中心 · 用心服务
+             社会保险事务中心 · 用心服务
            </p>
         </div>
       </div>

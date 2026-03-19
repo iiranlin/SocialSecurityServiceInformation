@@ -20,7 +20,7 @@ const HeaderTitle: React.FC<HeaderTitleProps> = ({ isScrolled }) => {
         <ShieldCheck className={`w-5 h-5 ${isScrolled ? 'text-primary' : 'text-white'}`} />
       </div>
       <span className={`text-lg font-bold tracking-tight ${isScrolled ? 'text-slate-800' : 'text-white drop-shadow-md'}`}>
-        南岸区社保服务
+        社保政策资讯
       </span>
     </div>
   );

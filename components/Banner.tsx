@@ -14,7 +14,7 @@ const Banner: React.FC<BannerProps> = ({ searchTerm, onSearchChange }) => {
       <div className="absolute inset-0 z-0">
         <img 
           src="/bg.png" 
-          alt="重庆南岸区" 
+          alt="重庆社保" 
           className="w-full h-full object-cover opacity-90"
         />
         {/* Subtle Gradient Overlay for Text Readability */}
@@ -31,7 +31,7 @@ const Banner: React.FC<BannerProps> = ({ searchTerm, onSearchChange }) => {
           </div>
           
           <h1 className="text-3xl md:text-4xl font-extrabold tracking-wide leading-tight mb-8 drop-shadow-lg">
-            <span className="block text-xl md:text-2xl font-medium mb-1 tracking-widest opacity-90">南岸区社保</span>
+            <span className="block text-xl md:text-2xl font-medium mb-1 tracking-widest opacity-90">社保政策</span>
             <span className="block bg-clip-text text-transparent bg-gradient-to-r from-white via-sky-100 to-sky-50 text-shadow-sm">
               服务资讯
             </span>
